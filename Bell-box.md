@@ -21,7 +21,7 @@ units are only available from [Amazon](https://www.amazon.co.uk/Honeywell-8EP420
 One of the alarm boxes is already installed and I wires this with some CAT6 cable.  The connections are as follows
 
 | Terminal name |   Colour     | Description                                    |
-+---------------+--------------+------------------------------------------------+
+| ------------- | ------------ | ---------------------------------------------- |
 | Battery +     | Orange       | This is the internal NiCad battery             |
 | Battery -     | Orange/white |      "                   "                     |
 | RTN -         | Brown        | Tamper return, needs to be held as -VE         |
