@@ -1,0 +1,1 @@
+Details about the alarm bell box used for the alarm system
