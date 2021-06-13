@@ -26,5 +26,7 @@ One of the alarm boxes is already installed and I wires this with some CAT6 cabl
 
 ## Pictures of Bell Box
 
+### Close up of wiring
 
+![Cat6 cable connection to bell box terminals](images/IMG_1704.jpeg)
 
