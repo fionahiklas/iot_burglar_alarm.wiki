@@ -23,7 +23,7 @@ One of the alarm boxes is already installed and I wires this with some CAT6 cabl
 | Terminal name |   Colour     | Description                                    |
 | ------------- | ------------ | ---------------------------------------------- |
 | Battery +     | Orange       | This is the internal NiCad battery             |
-| Battery -     | Orange/white |      "                   "                     |
+| Battery -     | Orange/white | This is the internal MiCad battery connection  |
 | RTN -         | Brown        | Tamper return, needs to be held as -VE         |
 | Hold off +    | Blue         | Supply 12V positive connection                 |
 | Hold off -    | Blue/white   | Supply negative connection                     |
