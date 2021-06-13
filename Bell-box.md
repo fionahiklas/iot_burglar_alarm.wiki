@@ -1,3 +1,10 @@
+- [Bell Box](#bell-box)
+  * [Hardware](#hardware)
+  * [Wiring](#wiring)
+  * [Picture](#pictures)
+    - [Close up of wiring](#close-up-of-wiring)
+ 
+
 # Bell Box
 
 ## Hardware
@@ -24,7 +31,7 @@ One of the alarm boxes is already installed and I wires this with some CAT6 cabl
 
 
 
-## Pictures of Bell Box
+## Pictures
 
 ### Close up of wiring
 
